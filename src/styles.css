@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+@import '@fontsource/anton/latin-400.css';
+@import '@fontsource-variable/inter/wght.css';
+
+@theme {
+  --font-poster: 'Anton', Impact, sans-serif;
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --color-paper: #f4f1eb;
+  --color-ink: #0d0d0d;
+  --color-rust: #c0301c;
+  --color-flame: #ff4a0a;
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
